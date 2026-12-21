@@ -212,6 +212,7 @@ public Solution solve(Problem p) {
 | [0056-merge-intervals](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0137-single-number-ii](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0139-word-break) |
@@ -356,6 +357,7 @@ public Solution solve(Problem p) {
 | ------- |
 | [0015-3sum](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0179-largest-number) |
@@ -414,6 +416,7 @@ public Solution solve(Problem p) {
 | ------- |
 | [0015-3sum](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
@@ -459,6 +462,7 @@ public Solution solve(Problem p) {
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0075-sort-colors) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -481,4 +485,8 @@ public Solution solve(Problem p) {
 | [0175-combine-two-tables](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0176-second-highest-salary) |
 | [0197-rising-temperature](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0197-rising-temperature) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
