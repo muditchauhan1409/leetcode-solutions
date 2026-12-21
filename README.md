@@ -262,6 +262,7 @@ public Solution solve(Problem p) {
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0162-find-peak-element) |
@@ -284,6 +285,7 @@ public Solution solve(Problem p) {
 | [0009-palindrome-number](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0415-add-strings](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0415-add-strings) |
 | [2032-largest-odd-number-in-string](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/2032-largest-odd-number-in-string) |
@@ -489,4 +491,8 @@ public Solution solve(Problem p) {
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0075-sort-colors) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
