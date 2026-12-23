@@ -214,6 +214,7 @@ public Solution solve(Problem p) {
 | [0073-set-matrix-zeroes](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -340,6 +341,7 @@ public Solution solve(Problem p) {
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0187-repeated-dna-sequences](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0187-repeated-dna-sequences) |
 | [0190-reverse-bits](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0190-reverse-bits) |
@@ -433,6 +435,7 @@ public Solution solve(Problem p) {
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0039-combination-sum) |
+| [0090-subsets-ii](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0090-subsets-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
