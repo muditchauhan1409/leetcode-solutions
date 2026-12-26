@@ -339,6 +339,7 @@ public Solution solve(Problem p) {
 | [0344-reverse-string](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0415-add-strings](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0415-add-strings) |
+| [0443-string-compression](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0742-to-lower-case](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0742-to-lower-case) |
 | [1078-remove-outermost-parentheses](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/1078-remove-outermost-parentheses) |
@@ -439,6 +440,7 @@ public Solution solve(Problem p) {
 | [0287-find-the-duplicate-number](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0443-string-compression](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0443-string-compression) |
 | [1894-merge-strings-alternately](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/1894-merge-strings-alternately) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/2271-rearrange-array-elements-by-sign) |
 ## Backtracking
