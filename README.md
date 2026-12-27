@@ -234,6 +234,7 @@ public Solution solve(Problem p) {
 | [0792-binary-search](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0792-binary-search) |
 | [0907-koko-eating-bananas](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0907-koko-eating-bananas) |
 | [1408-find-the-smallest-divisor-given-a-threshold](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/1408-find-the-smallest-divisor-given-a-threshold) |
+| [1528-kids-with-the-greatest-number-of-candies](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/1528-kids-with-the-greatest-number-of-candies) |
 | [1603-running-sum-of-1d-array](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/1603-running-sum-of-1d-array) |
 | [1646-kth-missing-positive-number](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/1646-kth-missing-positive-number) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/1878-check-if-array-is-sorted-and-rotated) |
