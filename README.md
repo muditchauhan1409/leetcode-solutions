@@ -229,6 +229,7 @@ public Solution solve(Problem p) {
 | [0238-product-of-array-except-self](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0334-increasing-triplet-subsequence](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0540-single-element-in-a-sorted-array](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0605-can-place-flowers](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0792-binary-search](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0792-binary-search) |
@@ -281,6 +282,7 @@ public Solution solve(Problem p) {
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0179-largest-number) |
+| [0334-increasing-triplet-subsequence](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [1961-maximum-ice-cream-bars](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/1961-maximum-ice-cream-bars) |
 | [2032-largest-odd-number-in-string](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/2032-largest-odd-number-in-string) |
@@ -526,4 +528,8 @@ public Solution solve(Problem p) {
 |  |
 | ------- |
 | [1146-greatest-common-divisor-of-strings](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/1146-greatest-common-divisor-of-strings) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/muditchauhan1409/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
